@@ -1,0 +1,1 @@
+Information about GBIF France's official website
