@@ -15,4 +15,6 @@ GBIF France team works on different projects links to its objectives :
 * Website skeleton for events hosted/proposed by GBIF France :
     * <http://10ans.gbif.fr>
     * CakePHP 
+* GBIF-Harvest
+* IPT
 
