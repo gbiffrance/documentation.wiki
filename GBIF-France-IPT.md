@@ -1,0 +1,1 @@
+Information about customization made on the GBIF France IPT
