@@ -3,7 +3,7 @@
 * [[GBIF France website|Official-website]]
 * E-learning website
   * [[Users|Elearning-website-users]]
-  * [[Developer|Elearning-website-(developers)]]
+  * [[Developers|Elearning-website-(developers)]]
 * [[National portal of GBIF|Atlas-of-living-France]]
 * [[Events website|Events-website]]
 * [[GBIF France hervester|GBIF-France-hervester]]
