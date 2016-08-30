@@ -1,7 +1,7 @@
 **Index**
 * [[Wiki home|Home]]
 * [[GBIF France website|Official-website]]
-* GBIF France e-learning website
+* E-learning website
   * [[ATutor | ATutor]]
   * [[formation.gbif.fr (users)|formation.gbif.fr (users)]]
   * [[formation.gbif.fr (developers)|formation.gbif.fr (developers)]]
