@@ -1,4 +1,3 @@
-## Users
 ### Access to the platform 
 
 Go to the following web address, <http://formation.gbif.fr/>,  to see the home page.
