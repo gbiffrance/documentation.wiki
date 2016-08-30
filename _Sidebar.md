@@ -1,7 +1,7 @@
 **Index**
 * [[Wiki home|Home]]
 * [[GBIF France website|Official-website]]
-* [[e-learning webiste|elearning-website]]
+* [[e-learning webiste|Training-website]]
 * [[National portal of GBIF|Atlas-of-living-France]]
 * [[Events website|Events-website]]
 * [[GBIF France hervester|GBIF-France-hervester]]
