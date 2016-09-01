@@ -39,3 +39,5 @@ After finishing all the installation steps, remove the extra right you gave earl
 
 > (11) $ sudo chmod 644 XXX
 
+####Remark
+You can find this documentation on a downloadable format in French and in [English](https://docs.google.com/document/d/1nP9gB28p-lD31hrRkMIwbF0q6eXArjfAHOOUi-sCq0A/edit?usp=sharing).
