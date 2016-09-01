@@ -2,7 +2,7 @@
 * [[Wiki home|Home]]
 * [[GBIF France website|Official-website]]
 * E-learning website
-  * [[ATutor | ATutor]]
+  * [[Introduction|Introduction-ATutor]]
   * [[formation.gbif.fr (users)|formation.gbif.fr (users)]]
   * [[formation.gbif.fr (developers)|formation.gbif.fr (developers)]]
 * [[National portal of GBIF|Atlas-of-living-France]]
