@@ -1,6 +1,6 @@
 ### Introduction
 
-In this wiki part, we will describe GBIF France's e-learning website following these questions :
+In this wiki part, we will describe GBIF France's e-learning website following these questions:
 - Why did we choose ATutor ? 
 - [[User guide for participants|formation.gbif.fr (users)]]
 - [[Developper guide|formation.gbif.fr (developers)]]
