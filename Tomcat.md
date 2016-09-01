@@ -30,8 +30,17 @@ There is two ways to restart Tomcat. At the GBIF France, we usually use the seco
 ### Tomcat 
 
 **Step 1**  
+There is two ways to install tomcat:
+- Install through apt-get (simplest method but not for every version of Tomcat)
+- Download the binary distribution from Apache Tomcat [website](http://tomcat.apache.org/).
+
+_1. Trough Apache Tomcat website_  
 Go to http://tomcat.apache.org/ then go to the left pane to choose your version of Tomcat, in the "Download" part ; take the package for your server type from the "Core" part of "Binary Distributions.".   
-After downloading the package, go to the "Documentation" section corresponding to the selected version “Documentation” section is just below the "Download" part.
+After downloading the package, go to the "Documentation" section corresponding to the selected version “Documentation” section is just below the "Download" part.  
+
+_2. Through apt-get command (for version 7)_  
+Update your apt-get package lists: `$ sudo apt-get update`  
+Run the following command to start the installation: `$ sudo apt-get install tomcat7`
 
 **Step 2**  
 Send the package you download on your server, then unzip the archive in the /usr/local/. You can change the name if you wish.
@@ -43,7 +52,7 @@ Create /CATALINA_HOME/conf/setenv.sh file: `$ sudo vi /CATALINA_HOME/conf/setenv
 Write the following line into it: `JDK_HOME=/usr/lib/jvm/java-6-openjdk-amd64`  
 
 **Step 4**  
-Give the extended permissions to the repertories `conf`, `logs`, `webapps` and `work` that you will find in the CATALINA_HOME folder using the following commands: 
+Give the extended permissions to the repertories `conf`, `logs`, `webapps` and `work` that you will find in the CATALINA_HOME folder using the following commands:  
 `$ chmod -R u+w /CATALINA_HOME/conf/`   
 `$ chmod -R u+w /CATALINA_HOME/logs/`   
 `$ chmod -R u+w /CATALINA_HOME/webapps/`       
