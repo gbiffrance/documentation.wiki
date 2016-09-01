@@ -1,5 +1,9 @@
 **Index**
 * [[Home page|Home Page]]
+* [[General documentation|General Documentation]]
+  * [[DataBase Management Systeme (DBMS)|DBMS]]
+  * [[Tomcat |Tomcat]]
+  * [[Linux helpful command|linux-commands]]
 * [[GBIF France website|Official-website]]
 * E-learning website
   * [[Introduction|Introduction-ATutor]]
