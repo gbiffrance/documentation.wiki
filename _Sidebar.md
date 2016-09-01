@@ -1,5 +1,5 @@
 **Index**
-* [[Wiki home|Home]]
+* [[Home page|Home]]
 * [[GBIF France website|Official-website]]
 * E-learning website
   * [[Introduction|Introduction-ATutor]]
