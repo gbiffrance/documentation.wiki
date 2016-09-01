@@ -17,6 +17,6 @@
 * GBIF France IPT
   * [[Introduction|Introduction-IPT]]
   * [[Installation|Installation-IPT]]
-  * [[Installation|Maintenance-IPT]]
+  * [[Maintenance|Maintenance-IPT]]
 * NPT
   * [[Installation|NPT-installation]]
