@@ -17,6 +17,6 @@ Than, you can export a single database without UTF-8 encoding
 Or, you can export a single database with UTF-8 encoding  
 `$ mysqldump -u root -p [base_name] > [backup_name].sql –default-character-set=utf8`   
 
-> More information about Mysqldump on the [MySQL 5.7 Reference Manual](http://dev.mysql.com/doc/refman/5.7/en/mysqldump.html)
+> More information about Mysqldump on the [MySQL 5.7 Reference Manual](http://dev.mysql.com/doc/refman/5.7/en/mysqldump.html) pages
 
  
