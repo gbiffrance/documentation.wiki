@@ -3,7 +3,8 @@
 * General documentation
   * [[Introduction|General-information]]
   * [[DataBase Management Systeme (DBMS)|DBMS]]
-  * [[Tomcat |Tomcat]]
+  * [[Tomcat|Tomcat]]
+  * [[Apache2|Apache2]]
   * [[Linux helpful command|linux-commands]]
 * [[GBIF France website|Official-website]]
 * E-learning website
