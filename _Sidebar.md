@@ -1,6 +1,7 @@
 **Index**
-* [[Home page|Home Page]]
-* [[General documentation|General Documentation]]
+* [[Home page|Home]]
+* General documentation
+  * [[Introduction|General-information]]
   * [[DataBase Management Systeme (DBMS)|DBMS]]
   * [[Tomcat |Tomcat]]
   * [[Linux helpful command|linux-commands]]
