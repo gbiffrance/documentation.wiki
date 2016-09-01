@@ -9,8 +9,8 @@
 * [[Events website|Events-website]]
 * [[GBIF France hervester|GBIF-France-hervester]]
 * GBIF France IPT
-  *[[Introduction|GBIF-France-IPT]]
-  *[[Installation|Installation-IPT]]
-  *[[Installation|Maintenance-IPT]]
+  * [[Introduction|GBIF-France-IPT]]
+  * [[Installation|Installation-IPT]]
+  * [[Installation|Maintenance-IPT]]
 * NPT
   * [[Installation|NPT-installation]]
