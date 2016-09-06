@@ -11,7 +11,9 @@
   * [[Introduction|Introduction-ATutor]]
   * [[formation.gbif.fr (users)|formation.gbif.fr (users)]]
   * [[formation.gbif.fr (developers)|formation.gbif.fr (developers)]]
-* [[National portal of GBIF|Atlas-of-living-France]]
+* National portal of GBIF
+  * [[Introduction|Atlas-of-living-France]]
+  * [[User guide|User-guide-ALF]]
 * [[Events website|Events-website]]
 * [[GBIF France hervester|GBIF-France-hervester]]
 * GBIF France IPT
