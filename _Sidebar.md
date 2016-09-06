@@ -14,6 +14,7 @@
   * [[formation.gbif.fr (developers)|formation.gbif.fr (developers)]]
 * National portal of GBIF
   * [[Introduction|Introduction-ALF]]
+  * [[Glossary|Glossary-ALF]]
   * [[User guide|User-guide-ALF]]
 * [[Events website|Events-website]]
 * [[GBIF France hervester|GBIF-France-hervester]]
