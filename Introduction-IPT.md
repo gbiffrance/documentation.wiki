@@ -2,9 +2,9 @@
 In this wiki section, we will describe GBIF France's IPT installation following these axes:
 
 * Introduction
-* [[Installation of the IPT|Installation-IPT]]
-* [[Maintenance of the IPT|Maintenance-IPT]]
-* [[Customization of the IPT|Customization-IPT]]
+* [[Installation|Installation-IPT]]
+* [[Maintenance|Maintenance-IPT]]
+* [[Customization|Customization-IPT]]
 
 You can find this documentation on a downloadable format in [English](https://docs.google.com/document/d/1F_ZpkA5RLMqdxz-4OwxXBrRu8HTNsGzqU2H9Hof_0Cg/edit?usp=sharing).
 
