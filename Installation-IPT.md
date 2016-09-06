@@ -4,8 +4,96 @@ For the necessary drive memory space, it depends on the size and number of IPT y
 
 Take as an average estimate 5 M for each IPT + 10 GB for the data folder (eg : at GBIF France, with more than 60 datasets, our data file reach 23 Go).
 
-> **Important**: The server must be accessible 24h/24 from outside!
+####Further information
 
-####Difference between mode 'Test' and 'Production'  
+You can install more than one instances of IPT on a single Tomcat.  
+Folder paths given in this guide are purely indicatives. You can choose any folder in your system.  
 
+> **Important**: The server must be accessible 24h/24 from outside! 
+
+### Basic installation
+
+#### Step 0
+
+Create a folder (`$ mkdir /[path_to_the_future_location_of_your_IPT_directory]/ipt`) which we will be named DIRNAME_IPT on  the wiki. This folder include  the directory where you will find data indexed through the IPT and its configuration files. The war file, itself,  will be hosted by the Tomcat.
+
+>**Note**: we not recommend to put the IPT data folder into the tomcat folder. 
+
+#### Step 1
+
+Go to DIRNAME_IPT and create another folder (`DIRNAME_IPT$ mkdir ipt_XXX`), this time for the data connected through the IPT that you will installed (named IPT_xxx later in the guide, where XXX is the name you want). It will also contains configuration and log files.
+
+You will need to give full right for this folder (`DIRNAME_IPT$ chmod -R 777 ipt_XXX`). GBIF.org need to be able to harvester the DarwinCore Archive from outside. 
+
+#### Step 2
+Write down the folder path that you just created: DIRNAME_IPT/ipt_XXX. We will re-use it  later in the guide.
+
+#### Step 3
+Download the IPT war file on [GBIF.org](http://www.gbif.org/ipt/releases) and rename the archive with ipt_XXX.war
+
+#### Step 4 (solution 1)
+Go to the manager page (see [[Tomcat|Tomcat]] chapter) and retrieve the archive from the `Browse` button in the `Deploy > War file to deploy` part and confirm.
+
+#### Step 4 (solution 2)
+Send the archive on the remote server: `$ scp ipt_XXX.war server_name@login:/path/to/`  
+Stop the Tomcat server (see [[Tomcat|Tomcat]] chapter)  
+Copy the new file on the Webapps folder on the Tomcat architecture: `$ cp /path/to/ipt_XXX.war /var/lib/tomcat<version>/webapps/`  
+Start the Tomcat server (see [[Tomcat|Tomcat]] chapter) 
+
+#### Step 5
+Go to the web page  `http://[server_DNS]:[Tomcat_Port]/ipt_xxx` or, in the Tomcat manager page, click on the IPT's name.    
+You will see  the first configuration page of the IPT : check the box (Licence acknowledgement) and give the path name chosen in step 2.
+
+#### Step 6
+2nd configuration page of the IPT : enter information for the administrator account of this IPT. You can configure an IPT instance using either mode 'Test' or mode 'Production'. 
+
+>**Difference between mode 'Test' and 'Production'**:  
 The 'test' mode give you the possibility to  take the tool in hand and make all  tests you want. IPT mode 'test' as the same behaviour of  an IPT in mode 'production' but the connection to  GBIF.org. It can ensure the following function : Archival filing, connection to a database, creating a Data Papers, etc. but it will not create  a DOI (Digital Object Identifier), neither the registration with GBIF.
+
+#### Step 7 (remove 8080 from the URL)
+Add to  the file `/etc/apache2/site-available/default` the following lines `ProxyPass      /ipt_XXX    [URL_for your_IPT]:[PORT_TOMCAT]/ipt_XXX` and `ProxyPassReverse    /ipt_XXX    [URL_for your_IPT]:[PORT_TOMCAT]/ipt_XXX` before the instruction `</VirtualHost>`
+
+#### Step 8 (change the access URL)
+Go to Administration space (third tab),   
+click on the icon settings (IPT settings) and   
+change the value in the Base URL field. 
+
+#### Step 9
+Finish installation by restarting Apache on the server (see [[Apache|Apache]] chapter)
+
+### Installation for a new GBIF node (on the GBIF France servers)
+
+#### Step 0
+Find a virtual machine where the instance can be hosted  
+
+#### Step 1 
+Go to DIRNAME_IPT and create a directory for the new  IPT (`/[Path_to_your_IPT_directory]/$ mkdir ipt_XXX`) (ipt_XXX with XXX : the country name) and change permissions of the file (`/[Path_to_your_IPT_directory]/$ chmod -R 777 ipt_xxx`).
+
+#### Follow Step 2 to 9 from Basic Installation
+
+#### Step 10
+Create another admin role for the IPT (see "Create an user account").
+
+> **Notes**: the first administrator will be from GBIF France's team and the second one will be someone for the GBIF node's IPT. 
+
+### Create an user account
+
+#### Step 1
+Click on the Administration tab and then the user sections logo
+
+#### Step 2
+Click on the `create` button
+
+#### Step 3
+Enter the requested information and click on the `Save` button
+
+>The roles are :
+- admin : they can make changes to all aspects of the instance of the IPT. 
+- Manager without registration rights : they are able to create, edit, remove, and manage resources they have created or have been invited to manage within the IPT instance. 
+- Manager with registration rights: they have the additional capability to register resources with the GBIF network. 
+- users : they can log in to the IPT and view resources, but cannot make any changes.
+
+
+
+
+
