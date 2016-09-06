@@ -18,5 +18,6 @@
   * [[Introduction|Introduction-IPT]]
   * [[Installation|Installation-IPT]]
   * [[Maintenance|Maintenance-IPT]]
+  * [[Customization|Customization-IPT]]
 * NPT
   * [[Installation|NPT-installation]]
