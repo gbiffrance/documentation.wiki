@@ -1,8 +1,8 @@
 **Index**
 * [[Home page|Home]]
-  * [[Acronyms|Acronym]]
 * General documentation
   * [[Introduction|General-information]]
+  * [[Acronyms|Acronym]]
   * [[DataBase Management Systeme (DBMS)|DBMS]]
   * [[Tomcat|Tomcat]]
   * [[Apache2|Apache2]]
