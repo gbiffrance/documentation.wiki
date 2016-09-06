@@ -1,5 +1,6 @@
 **Index**
 * [[Home page|Home]]
+  * [[Glossary|Glossary]]
 * General documentation
   * [[Introduction|General-information]]
   * [[DataBase Management Systeme (DBMS)|DBMS]]
