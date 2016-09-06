@@ -12,7 +12,7 @@
   * [[formation.gbif.fr (users)|formation.gbif.fr (users)]]
   * [[formation.gbif.fr (developers)|formation.gbif.fr (developers)]]
 * National portal of GBIF
-  * [[Introduction|Atlas-of-living-France]]
+  * [[Introduction|Introduction-ALF]]
   * [[User guide|User-guide-ALF]]
 * [[Events website|Events-website]]
 * [[GBIF France hervester|GBIF-France-hervester]]
