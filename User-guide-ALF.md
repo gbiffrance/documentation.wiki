@@ -1,5 +1,5 @@
+## Administration 
 ### How to upload a new Dataset into ALF
-
 #### Step 0
 When a new dataset in connect to [GBIF.org](http://www.gbif.org), the GBIF France's data engineer send a e-mail to `dev@gbif.fr` in order to let us know about this new integration (with the new dataset's webpage). 
 You need to request for these informations:
@@ -14,10 +14,24 @@ Choose to download the DwC Archive (not the CSV file). It can take between few m
 >**Note**: you will need to log in in order to download the DwC Archive. 
 
 #### Step 2
-When you receive the email, download the DwC-A and open the txt file. 
-Look for the Institution code and Collection code. 
+When you receive the email, download the DwC-A and open the occurrence.txt file. 
+
+>**Note** (open the occurrence.txt):  
+1. Open Excel and an blank workbook  
+2. Choose `Data` Tab than click on `From text`  
+3. Choose your occurrence.txt  
+4. Choose `Delimited` on your `Text import Wizard` then click `Next`  
+5. Choose `Tab` as Delimeters, and `General` as Format
+
+Look for the Institution code and Collection code. We recommande you to use the `Filter` commande in order to find all the Collection code and Institution code (possibly more than one).  
 
 >**Important**: you need to keep the institution and collection code in order to create the mapping between Institution, Collection and DataResource.  
 
 #### Step 3
 Go to the [Administration page](http://portail.gbif.fr/collectory/manage/list) of ALF using login and password provided by GBIF France.
+
+#### Step 4
+### How to index a dataRessource
+### How to create a new contact
+### How to create a new collection
+### How to create a new institution
