@@ -7,8 +7,10 @@ In this section, we will describe how GBIF France IT Team manage their Tomcat in
 As the default port of Tomcat is 8080, we will use it during all the procedure. You can change the default port (see Step 4 of the installation procedure).
 
 Tomcat Home Page : `http://[server_DNS]:8080/`  
-Tomcat Manager Page : `[DNS_du_serveur]:8080/manager/html`  
-Tomcat Status Information Page : `[DNS_du_serveur]:8080/manager/status`   
+Tomcat Manager Page : `[server_DNS]:8080/manager/html`  
+Tomcat Status Information Page : `[server_DNS]:8080/manager/status` 
+
+> **Note**: in the entire wiki, we will use the global variable `CATALINA_HOME`. It represent the path to Tomcat repository (`/usr/local/tomcat` for example).   
 
 ### Starting commands
 There is three ways to start Tomcat. At the GBIF France, we usually use the third one. 
@@ -43,12 +45,12 @@ Update your apt-get package lists: `$ sudo apt-get update`
 Run the following command to start the installation: `$ sudo apt-get install tomcat7`
 
 **Step 2**  
-Send the package you download on your server, then unzip the archive in the /usr/local/. You can change the name if you wish.
+Send the package you download on your server, then unzip the archive in the `/usr/local/` (you can change the name if you wish).
 
-> For the remainder of this guide:  CATALINA_HOME = "[path_to_the_file]" (/usr/local/tomcat/ for example)
+> **Note**: as a reminder, CATALINA_HOME will be the path to Tomcat directory.   
 
 **Step 3**  
-Create /CATALINA_HOME/conf/setenv.sh file: `$ sudo vi /CATALINA_HOME/conf/setenv.sh`  
+Create `/CATALINA_HOME/conf/setenv.sh` file: `$ sudo vi /CATALINA_HOME/conf/setenv.sh`  
 Write the following line into it: `JDK_HOME=/usr/lib/jvm/java-6-openjdk-amd64`  
 
 **Step 4**  
@@ -60,8 +62,8 @@ Give the extended permissions to the repertories `conf`, `logs`, `webapps` and `
   
 > If you have another application that uses port 8080, follow the instructions below, otherwise jump to step 5.  
 
-Open the `CATALINA_HOME/conf/server.xml` and search for "8080".  
-Change it to a number between 1025 and 8079, the corresponding number becomes your new Tomcat’s port .
+Open the `CATALINA_HOME/conf/server.xml` and search for `8080`.  
+Change it to a **number between 1025 and 8079**, the corresponding number becomes your new Tomcat’s port .
 
 **Step 5**  
 Open `CATALINA_HOME/conf/tomcat-users.xml` and add the following line:  
@@ -72,4 +74,4 @@ Open `CATALINA_HOME/conf/tomcat-users.xml` and add the following line:
 
 **Step 6**  
 Now start Tomcat (see Starting commands)   
-Check if the installation is completed by going to `http://[server_DNS]:8080/`
+Check if the installation is completed by going to the Tomcat homepage	
