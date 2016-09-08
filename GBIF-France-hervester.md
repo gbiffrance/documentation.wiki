@@ -1,1 +1,0 @@
-Information about the GBIF France hervester based on HIT developed by GBIF
