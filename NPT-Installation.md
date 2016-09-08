@@ -1,6 +1,6 @@
 #### Step 1
 
-Save the content of your database either with the interface or with command lines ((see section `How to save Database` in the [[Database Management System (DBMS)|DBMS]] chapter). 
+Save the content of your database either with the interface or with command lines (see section `How to save Database` in the [[Database Management System (DBMS)|DBMS]] chapter). 
 
 ####Step 2
 Create an empty  database and write down informations needed to access it ( database name, login and user’s password with administrative rights on this database).
@@ -11,7 +11,7 @@ Send files and directory representing the site on its future server location. In
 - sending files to the distant server: `$ rsync -apvz [file] [login_name]@[IP_server_adress]:/home/[user_name_dir]`
 - connect to the server: `$ ssh [IP_server_adress] -l [login_name]`
 - copy file: `$ cp [file] [new_path_for_the_file]/`
-- unzip an archive ((see section `Unzip an archive` in [[Tips|linux-commands]] chapter`)
+- unzip an archive (see section `Unzip an archive` in [[Tips|linux-commands]] chapter`)
 
 #### Step 4
 Go to the URL  of your NPT website ([site_URL]/[directory_name]) and start the installation.
