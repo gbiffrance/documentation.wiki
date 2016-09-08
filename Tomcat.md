@@ -12,6 +12,8 @@ Tomcat Status Information Page : `http://[server_DNS]:8080/manager/status`
 
 > **Note**: in the entire wiki, we will use the global variable `CATALINA_HOME`. It represent the path to Tomcat repository (`/usr/local/tomcat` for example).   
 
+Current version at GBIF France : tomcat 7.
+
 ### Starting commands
 There is three ways to start Tomcat. At the GBIF France, we usually use the third one. 
 > \(1) $ CATALINA_HOME/bin/startup.sh  
