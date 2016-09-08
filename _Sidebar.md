@@ -17,7 +17,7 @@
   * [[Glossary|Glossary-ALF]]
   * [[User guide|User-guide-ALF]]
 * [[Events website|Events-website]]
-* [[GBIF France hervester|GBIF-France-hervester]]
+* [[GBIF France harvester|GBIF-France-harvester]]
 * GBIF France IPT
   * [[Introduction|Introduction-IPT]]
   * [[Installation|Installation-IPT]]
