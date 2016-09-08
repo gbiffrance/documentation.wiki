@@ -29,9 +29,7 @@ There is two ways to restart Tomcat. At the GBIF France, we usually use the seco
 > \(1) $ CATALINA_HOME/bin/catalina.sh restart   
 \(2) $ sudo service tomcat<version> restart
 
-## Installation
-
-### Tomcat 
+## Installation 
 
 **Step 1**  
 There is two ways to install tomcat:
