@@ -1,7 +1,7 @@
 ### Installation
 
 **Step 1**
-- Back up your database (see section "How to save Database")
+- Back up your database (see section `How to save Database in the [[Database Management System (DBMS)|DBMS]] chapter`)
 
 **Step 2**
 - Following the instructions (available here : <http://www.atutor.ca/atutor/docs/installation.php>) to complete the installation.
