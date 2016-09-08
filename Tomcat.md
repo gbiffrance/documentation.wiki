@@ -7,8 +7,8 @@ In this section, we will describe how GBIF France IT Team manage their Tomcat in
 As the default port of Tomcat is 8080, we will use it during all the procedure. You can change the default port (see Step 4 of the installation procedure).
 
 Tomcat Home Page : `http://[server_DNS]:8080/`  
-Tomcat Manager Page : `[server_DNS]:8080/manager/html`  
-Tomcat Status Information Page : `[server_DNS]:8080/manager/status` 
+Tomcat Manager Page : `http://[server_DNS]:8080/manager/html`  
+Tomcat Status Information Page : `http://[server_DNS]:8080/manager/status` 
 
 > **Note**: in the entire wiki, we will use the global variable `CATALINA_HOME`. It represent the path to Tomcat repository (`/usr/local/tomcat` for example).   
 
@@ -63,7 +63,7 @@ Give the extended permissions to the repertories `conf`, `logs`, `webapps` and `
 > If you have another application that uses port 8080, follow the instructions below, otherwise jump to step 5.  
 
 Open the `CATALINA_HOME/conf/server.xml` and search for `8080`.  
-Change it to a **number between 1025 and 8079**, the corresponding number becomes your new Tomcat’s port .
+Change it to a number between 1025 and 8079, the corresponding number becomes your new Tomcat’s port .
 
 **Step 5**  
 Open `CATALINA_HOME/conf/tomcat-users.xml` and add the following line:  
