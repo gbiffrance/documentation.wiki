@@ -31,6 +31,35 @@ Look for the Institution code and Collection code. We recommande you to use the 
 Go to the [Administration page](http://portail.gbif.fr/collectory/manage/list) of ALF using login and password provided by GBIF France.
 
 #### Step 4
+Go to [Télécharger le fichier GBIF](http://metadonnee.gbif.fr/dataResource/gbifUpload) in order to download the DwC-A. 
+
+#### Step 5
+In the mail that GBIF send you after requesting a dataset download, copy the link (in red on the screenshot below). 
+![GBIF email](https://github.com/gbiffrance/documentation/blob/master/screenshot/gbif_email.PNG)
+
+Paste the link inot the `Fichier d'archive du Darwin core GBIF` form than click on `Download file and create/update resource`
+
+#### Step 6
+If the file has been successfully download by the system, you will see the message below  
+
+> A resource has been created from this archive with the name:
+[NAME OF THE RESOURCE].
+Click here to view this resource.
+
+#### Step 7
+Click on the `Click here to view this resource` link in order to see the data resource created.  
+Not all of the metadata has been filled. For example, Contact and Location need to be fill after downloading the DwC-A.
+
+> **Note**: we invite you to see the section `How to fill data resource's metadata` for more details.
+
+#### Step 8
+If the data resource is a collection, you need to create it (see `How to create a collection` section)
+If the Institution that owned the data resource does not exist, you need to create it (see `How to create an institution` section)
+
+>**Important**: in the case of a new institution, you will also need to add it in the partnership tab on the GBIF France website. 
+
+
+
 ### How to index a dataRessource
 ### How to create a new contact
 ### How to create a new collection
