@@ -36,7 +36,7 @@ Go to [Télécharger le fichier GBIF](http://metadonnee.gbif.fr/dataResource/gbi
 #### Step 5
 In the mail that GBIF send you after requesting a dataset download, copy the link (in red on the screenshot below).   
 
-![GBIF Email]( documentation/screenshot/gbif_email.png )
+![GBIF Email]( https://github.com/gbiffrance/documentation/blob/master/screenshot/gbif_email.PNG )
 
 Paste the link inot the `Fichier d'archive du Darwin core GBIF` form than click on `Download file and create/update resource`
 
