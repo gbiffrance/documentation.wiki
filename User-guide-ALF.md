@@ -38,7 +38,7 @@ In the mail that GBIF send you after requesting a dataset download, copy the lin
 
 ![GBIF Email]( https://github.com/gbiffrance/documentation/blob/master/screenshot/gbif_email.PNG )
 
-Paste the link inot the `Fichier d'archive du Darwin core GBIF` form than click on `Download file and create/update resource`
+Paste the link into the `Fichier d'archive du Darwin core GBIF` form than click on `Download file and create/update resource`
 
 #### Step 6
 If the file has been successfully download by the system, you will see the message below  
