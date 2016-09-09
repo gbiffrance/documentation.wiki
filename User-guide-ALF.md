@@ -34,7 +34,8 @@ Go to the [Administration page](http://portail.gbif.fr/collectory/manage/list) o
 Go to [Télécharger le fichier GBIF](http://metadonnee.gbif.fr/dataResource/gbifUpload) in order to download the DwC-A. 
 
 #### Step 5
-In the mail that GBIF send you after requesting a dataset download, copy the link (in red on the screenshot below). 
+In the mail that GBIF send you after requesting a dataset download, copy the link (in red on the screenshot below).   
+
 ![GBIF email](https://github.com/gbiffrance/documentation/blob/master/screenshot/gbif_email.PNG)
 
 Paste the link inot the `Fichier d'archive du Darwin core GBIF` form than click on `Download file and create/update resource`
@@ -42,8 +43,8 @@ Paste the link inot the `Fichier d'archive du Darwin core GBIF` form than click 
 #### Step 6
 If the file has been successfully download by the system, you will see the message below  
 
-> A resource has been created from this archive with the name:
-[NAME OF THE RESOURCE].
+> A resource has been created from this archive with the name:  
+[NAME OF THE RESOURCE].  
 Click here to view this resource.
 
 #### Step 7
