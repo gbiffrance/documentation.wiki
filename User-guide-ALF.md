@@ -1,4 +1,5 @@
 ## Administration 
+
 ### How to upload a new Dataset into ALF
 #### Step 0
 When a new dataset in connect to [GBIF.org](http://www.gbif.org), the GBIF France's data engineer send a e-mail to `dev@gbif.fr` in order to let us know about this new integration (with the new dataset's webpage). 
@@ -59,9 +60,25 @@ If the Institution that owned the data resource does not exist, you need to crea
 
 >**Important**: in the case of a new institution, you will also need to add it in the partnership tab on the GBIF France website. 
 
+### How to index a dataResource
+#### Step 1
+Connect to the server (vm-6) as root (`$ sudo su`).
 
+#### Step 2
+Connect to the biocache interface by typing in command line: `$ biocache`.
 
-### How to index a dataRessource
+#### Step 3 (if the dataResource is not too big) :
+Run the following command : `ingest -dr <resource-id>`
+
+>**Note**:  
+The `resource-id` can be found in the URL of the newly created document
+
+![Resource ID]( https://github.com/gbiffrance/documentation/blob/master/screenshot/url-new-dataresource.PNG )
+
+#### Step 3 (if the dataResource is too big > 5M occurrences)
+
+### How to link dataResource to Collection and/or Institution
+
 ### How to create a new contact
 ### How to create a new collection
 ### How to create a new institution
