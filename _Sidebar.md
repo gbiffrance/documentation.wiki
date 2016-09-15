@@ -15,7 +15,9 @@
 * National portal of GBIF
   * [[Introduction|Introduction-ALF]]
   * [[Glossary|Glossary-ALF]]
-  * [[User guide|User-guide-ALF]]
+  * User guide
+    * [[Administration|Administration-ALF]]
+    * [[Metadata|Metadata-ALF]]
 * [[Events website|Events-website]]
 * [[GBIF France harvester|GBIF-France-harvester]]
 * GBIF France IPT
