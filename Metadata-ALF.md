@@ -1,6 +1,9 @@
 ## Metadata
 
-### How to fill 
-### How to create a new contact
-### How to create a new collection
-### How to create a new institution
+### How to fill Collection's general information
+
+### How to fill Institution's general information
+
+### How to fill Location 
+
+### How to fill contact information
