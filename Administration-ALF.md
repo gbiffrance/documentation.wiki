@@ -5,7 +5,7 @@ In this part, we will describe the different functionalities link to Institution
 * Create an institution
 
 >**Note**  
-See the chapter `[[Metadata|Metadata-ALF]]` to modify institution's metadata.
+See the chapter [[Metadata|Metadata-ALF]] to modify institution's metadata.
 
 ### How to show all the institutions registred in ALF
 
