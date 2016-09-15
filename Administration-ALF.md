@@ -23,7 +23,7 @@ In this part, we will describe the different functionalities link to dataResourc
 * Link a dataResource to Collection(s) or/and Institution
 
 >**Note**  
-See the chapter `[[Metadata|Metadata-ALF]]` to modify dataResource's metadata.
+See the chapter [[Metadata|Metadata-ALF]] to modify dataResource's metadata.
 
 ### How to upload a new dataResource with a dataset connected through GBIF
 #### Step 0
