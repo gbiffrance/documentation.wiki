@@ -103,7 +103,7 @@ Go to `Administration > Gérer les provider map > Ajouter un Provider Map` than 
 More information on `How to create a provider code` and `How to create a provider map` sections.
 
 #### Step 10
-In Biocache, run `ingest -dr <resrouce-id>`  
+In Biocache, run `ingest -dr <dr-id>`  
 
 >**Note** For more information about the indexation of a new dataResource, see [[Biocache|Biocache-ALF]] chapter.
 
