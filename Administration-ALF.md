@@ -20,7 +20,6 @@ In this part, we will describe the different functionalities link to dataResourc
 * Create a dataResource
 * Upload a dataResource with a dataset connected through GBIF
 * Upload all datasets from a specific country
-* Link a dataResource to Collection(s) or/and Institution
 
 >**Note**  
 See the chapter [[Metadata|Metadata-ALF]] to modify dataResource's metadata.
@@ -86,7 +85,21 @@ If the Institution that owned the data resource does not exist, you need to crea
 >**Important**: in the case of a new institution, you will also need to add it in the partnership tab on the GBIF France website. 
 
 #### Step 9
-Index the new dataResource (see [[Biocache|Biocache-ALF]] section)
+You need to link the dataResource to the institution and/or the collection.  
+** Step 9.1** : creation of provider code  
+If you dataResource is link to a collection and an institution, make sure that you create all to provider code (`Administration > Gérer les provider code > Ajouter un Provider Code`) using collectionCode and institutionCode finding in `Step 2`.  
+** Step 9.2** : creation of provider map
+Go to `Administration > Gérer les provider map > Ajouter un Provider Map` than fill the form with:  
+* Institution name
+* Collection name
+* Institution code (one or more)
+* Collection code (one or more)
 
-### How to link a dataResource to Collection(s) and/or Institution(s)
+>**Note**
+More information on `How to create a provider code` and `How to create a provider map` sections.
+
+#### Step 10
+In Biocache, run `ingest -dr <resrouce-id>`  
+
+>**Note** For more information about the indexation of a new dataResource, see [[Biocache|Biocache-ALF]] chapter.
 
