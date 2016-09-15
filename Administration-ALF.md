@@ -85,10 +85,14 @@ If the Institution that owned the data resource does not exist, you need to crea
 >**Important**: in the case of a new institution, you will also need to add it in the partnership tab on the GBIF France website. 
 
 #### Step 9
-You need to link the dataResource to the institution and/or the collection.  
-** Step 9.1** : creation of provider code  
+You need to link the dataResource to the institution and/or the collection.   
+
+
+**Step 9.1** : creation of provider code  
 If you dataResource is link to a collection and an institution, make sure that you create all to provider code (`Administration > Gérer les provider code > Ajouter un Provider Code`) using collectionCode and institutionCode finding in `Step 2`.  
-** Step 9.2** : creation of provider map
+
+
+**Step 9.2** : creation of provider map
 Go to `Administration > Gérer les provider map > Ajouter un Provider Map` than fill the form with:  
 * Institution name
 * Collection name
