@@ -88,22 +88,5 @@ If the Institution that owned the data resource does not exist, you need to crea
 #### Step 9
 Index the new dataResource (see [[Biocache|Biocache-ALF]] section)
 
-### How to index a dataResource
-#### Step 1
-Connect to the server (vm-6) as root (`$ sudo su`).
-
-#### Step 2
-Connect to the biocache interface by typing in command line: `$ biocache`.
-
-#### Step 3 (if the dataResource is not too big) :
-Run the following command : `ingest -dr <resource-id>`
-
->**Note**:  
-The `resource-id` can be found in the URL of the newly created document
-
-![Resource ID]( https://github.com/gbiffrance/documentation/blob/master/screenshot/url-new-dataresource.PNG )
-
-#### Step 3 (if the dataResource is too big > 5M occurrences)
-
 ### How to link a dataResource to Collection(s) and/or Institution(s)
 
