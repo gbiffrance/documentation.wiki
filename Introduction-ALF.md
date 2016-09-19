@@ -7,7 +7,7 @@ GBIF France has configured and installed three parts of Atlas of Living Australi
 
 ### Documentation 
 
-Through a mentoring between GBIF Belgium, GBIF Spain, GBIF Portugal and GBIF France, we wrote a documentation in several languages about Atlas of living Australia's software : [Generic-Hub](https://github.com/AtlasOfLivingAustralia/generic-hub) and [Generic-Collectory](https://github.com/AtlasOfLivingAustralia/generic-collectory). You can find the documentation in the GBIF community site (Group: Nodes of Europe).   
+Through a mentoring between GBIF Belgium, GBIF Spain, GBIF Portugal and GBIF France, we wrote a documentation in several languages about Atlas of living Australia's software : [Generic-Hub](https://github.com/AtlasOfLivingAustralia/generic-hub) and [Generic-Collectory](https://github.com/AtlasOfLivingAustralia/generic-collectory). You can find the documentation in the GBIF community site (Group: Nodes of Europe). This wiki is based on this documentation with more specification from GBIF France architecture.     
 
 You can find more information on the [wiki](https://github.com/AtlasOfLivingAustralia/documentation/wiki) of the Atlas of Living Australia's Github account.  
 
