@@ -14,3 +14,9 @@ Be sure that the MySQL connexion in the configuration file `collectory-config.pr
     dataSource.url=jdbc:mysql://localhost:3306/collectory?autoReconnect=true&connectTimeout=0&useUnicode=true&characterEncoding=UTF-8
 
 ### Cassandra
+
+Data from dateResource are stored in Cassandra and indexed in SOLR. The elements are stored in a keyspace named `occ`. We will give you some commends helpful for using Cassandra in this particular example. For more information, you need to go to the [DBMS](https://github.com/gbiffrance/documentation/wiki/DBMS) chapter.  
+- Where occurrence data is stored: `$ cd /data/cassandra/data/occ`
+- Connect to cassandra: `$ cassandra-cli`
+- Use the ALF's keyspace: `$ use occ;`
+- Print a specific record: `[default@occ] get occ where uuid = 'e47e0e31-ff9c-4f31-b598-34f452cb023f';`
