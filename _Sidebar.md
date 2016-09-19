@@ -19,7 +19,7 @@
     * [[Administration|Administration-ALF]]
     * [[Metadata|Metadata-ALF]]
     * [[Biocache|Biocache-ALF]]
-    * [[MySQL|Mysql-ALF]]
+    * [[Storage|Storage-ALF]]
 * [[Events website|Events-website]]
 * [[GBIF France harvester|GBIF-France-harvester]]
 * GBIF France IPT
