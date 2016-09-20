@@ -3,3 +3,4 @@
 | Acronym | Full name           |
 | ------- | ------------------- |
 | DwC-A   | Darwin Core Archive |
+| IPT     | Integreted Publishing Toolkit |
