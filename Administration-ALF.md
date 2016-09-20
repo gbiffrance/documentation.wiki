@@ -76,7 +76,7 @@ Click here to view this resource.
 Click on the `Click here to view this resource` link in order to see the data resource created.  
 Not all of the metadata has been filled. For example, Contact and Location need to be fill after downloading the DwC-A.
 
-> **Note**: we invite you to see the chapter `[[Metadata|Metadata-ALF]]` for more details.
+> **Note**: we invite you to see the chapter [[Metadata|Metadata-ALF]] for more details.
 
 #### Step 8
 If the data resource is a collection, you need to create it (see `How to create a collection` section)
