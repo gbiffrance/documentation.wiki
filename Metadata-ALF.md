@@ -9,6 +9,7 @@
 ### How to fill Contact information
 
 ### How to manage logo of an institution
+![Manage Logo ](https://github.com/gbiffrance/documentation/blob/master/screenshot/manage-logo.PNG)
 
 1. Connect to the [administration page](http://metadonnee.gbif.fr/manage/list) of the portal 
 2. Click on `Voir toutes les institutions`
@@ -20,7 +21,7 @@ After this, you can do several things as:
 5. Click on the `Mettre à jour` (update), `Supprimer` (delete) or `Annuler` (cancel) button to finish your action 
 
 
-![Manage Logo ](https://github.com/gbiffrance/documentation/blob/master/screenshot/manage-logo.PNG)
+
 
 
 
