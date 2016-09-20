@@ -1,9 +1,9 @@
 ### Introduction
 
 GBIF France has configured and installed three parts of Atlas of Living Australia (ALA) platform:
-- [GBIFFrance-collectory](https://github.com/gbiffrance/gbiffrance-collectory): it's a fork of ALA's collectory-plugin and can be accessible through metadonnee.gbif.fr.
-- [GBIFFrance-hub](https://github.com/gbiffrance/gbiffrance-hub): it's fork of ALA's generic-hub and can be accessible through recherche.gbif.fr.
-- [Spatial-portal](https://github.com/gbiffrance/spatial-portal): it's fork of ALA's spatial-portal and can be accessible through spatial.gbif.fr.
+- [GBIFFrance-collectory](https://github.com/gbiffrance/gbiffrance-collectory): it's a fork of ALA's collectory-plugin and can be accessible through <http://metadonnee.gbif.fr>.
+- [GBIFFrance-hub](https://github.com/gbiffrance/gbiffrance-hub): it's a fork of ALA's generic-hub and can be accessible through <http://recherche.gbif.fr>.
+- [Spatial-portal](https://github.com/gbiffrance/spatial-portal): it's a fork of ALA's spatial-portal and can be accessible through <http://spatial.gbif.fr>.
 
 ### Documentation 
 
