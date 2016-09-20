@@ -6,6 +6,6 @@ GBIF France team works on different projects links to its objectives and you wil
 * [[French national portal of GBIF named ALF|Introduction-ALF]] 
 * [[Events website|Events-website]] (website skeleton for events hosted/proposed by GBIF France)
 * [[GBIF France harvester|GBIF-France-harvester]]
-* [[manages different IPTs...|Introduction-IPT]]
+* [[manages different IPTs|Introduction-IPT]]...
 
 Moreover, we decide to add a [[general documentation|General-information]] chapter where we will talked about softwares installed in the GBIF France architecture as Tomcat, Apache, ect. but also some useful Linux commend lines on the GBIF France environment and acronyms used by the GBIF France tech team.
