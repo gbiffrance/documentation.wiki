@@ -1,4 +1,4 @@
-You will find in this wiki all information needed to manage and improve GBIF France technical projects. At first, it's dedicated to the GBIF France IT Team but open to everybody that will need information about us. If you need more information, please do not hesitate to contact us directly (through GitHub or [GBIF France website](http://www.gbif.fr/contact).
+You will find in this wiki all information needed to manage and improve GBIF France technical projects. At first, it's dedicated to the GBIF France IT Team but open to everybody that will need information about us. If you need more information, please do not hesitate to contact us directly (through GitHub or [GBIF France website](http://www.gbif.fr/contact)).
 
 GBIF France team works on different projects links to its objectives and you will find documentation for all of those points :
 * [[Official website|Official-website]]
