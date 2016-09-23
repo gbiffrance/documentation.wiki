@@ -14,3 +14,16 @@ We will find here some commands that we use a lot at the GBIF France.
 `$ tar xvf [archive_name].tar`    
 `$ tar zxvf [archive_name].tar.gz`  
 
+**Change Java home**    
+`$ export JAVA_HOME=/PATH/FOR/JAVA`  
+
+**How to find the size of a folder**  
+`$ du -hs`  
+
+**List files with size human readable**  
+`$ ls -lh`  
+
+**Count number of files in a specific folder**  
+`$ ls -Al | wc -l`  
+
+
