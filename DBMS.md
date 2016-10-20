@@ -3,12 +3,15 @@
 #### Create a database
     mysql> create database if not exists collectory default character set = 'utf8';
 
-#### Show users
-    mysql> select * from mysql.user \G;
+#### Users
+    mysql> select * from mysql.user \G; // shows user of MySQL with password and right
 
 > If you add \G at the end of the command line, you will be able to see the result in a more readable way.
 
-    mysql> desc mysql.user; // show columns of mysql.user table
+    mysql> desc mysql.user; // shows columns of mysql.user table
+
+#### Columns
+    mysql> show columns from [table_name]; // shows columns of specific table [table_name]
 
 ### Dump a database
 
