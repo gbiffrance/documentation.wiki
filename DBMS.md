@@ -13,6 +13,15 @@
 #### Columns
     mysql> show columns from [table_name]; // shows columns of specific table [table_name]
 
+#### SQL query result on a external file
+    mysql> select first_name, last_name, email from contact 
+           into outfile '/tmp/result.csv' 
+           fields terminated by ',' 
+           enclosed by '"' 
+           lines terminated by '\n'; 
+
+> The outfile need to be on the `/tmp` folder because MySQL doesn't have right to write/create in another folder.
+
 ### Dump a database
 
 Save the content of your database either with the interface or with command lines.
