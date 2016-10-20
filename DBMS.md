@@ -8,10 +8,12 @@
 
 > If you add \G at the end of the command line, you will be able to see the result in a more readable way.
 
-    mysql> desc mysql.user; // shows columns of mysql.user table
+    
 
 #### Columns
     mysql> show columns from [table_name]; // shows columns of specific table [table_name]
+
+    mysql> desc [table_name]; // shows columns of [table_name]
 
 #### SQL query result on a external file
     mysql> select first_name, last_name, email from contact 
