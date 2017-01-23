@@ -82,11 +82,19 @@ Create an URL for this specific IPT. At the GBIF France, we unify our URL as you
 | GBIF Togo         | ipt-togo.gbif.fr        |
 
 
-#### Step 8 (remove 8080 from the URL)
-Add to  the file `/etc/apache2/site-available/default` the following lines before the instruction `</VirtualHost>` : 
+#### Step 8 (link the new IPT to the new URL)
+Create the file `ipt_XXX.gbif.fr.conf` on 
 
-    ProxyPass      /ipt_XXX    [URL_for your_IPT]:[PORT_TOMCAT]/ipt_XXX 
-    ProxyPassReverse    /ipt_XXX    [URL_for your_IPT]:[PORT_TOMCAT]/ipt_XXX 
+     
+
+Copy the `skeleton.gbif.fr.conf` file into `/etc/apache2/sites-enable/` folder
+    
+    $ sudo cp /home/ubuntu/skeleton.gbif.fr.conf /etc/apache2/sites-enable/ipt_XXX.gbif.fr.conf
+
+Modify the file with the information below : 
+
+    <serverName> : new URL
+    ipt_XXX : name of the IPT war file
 
 #### Step 9 (change the access URL)
 Go to Administration space (third tab),   
