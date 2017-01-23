@@ -42,7 +42,7 @@ Start the Tomcat server (see [[Tomcat|Tomcat]] chapter)
 
 #### Step 5
 Go to the web page  `http://[server_DNS]:[Tomcat_Port]/ipt_xxx` or, in the Tomcat manager page, click on the IPT's name.    
-You will see  the first configuration page of the IPT : check the box (Licence acknowledgement) and give the path name chosen in step 2.
+You will see  the first configuration page of the IPT : check the box (Licence acknowledgement) and enter `DIRNAME_IPT/ipt_XXX` in the second field.
 
 #### Step 6
 2nd configuration page of the IPT : enter information for the administrator account of this IPT. You can configure an IPT instance using either mode 'Test' or mode 'Production'. 
