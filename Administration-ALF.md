@@ -33,8 +33,8 @@ You need to request for these informations:
 
 #### Step 1
 Go to the dataset webpage on [GBIF.org](http://www.gbif.org/datasets).   
-Click on `View occurrence` than `Download`.   
-Choose to download the DwC Archive (not the CSV file). It can take between few minutes to several hours to receive the download email. 
+Click on `Download` than on `GBIF annotated archive`.   
+Choose to download the DwC Archive (not the CSV file). It can take between few minutes to several hours to receive the  email. 
 
 >**Note**: you will need to log in in order to download the DwC Archive. 
 
