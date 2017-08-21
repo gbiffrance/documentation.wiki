@@ -139,3 +139,5 @@ Verification step:
 2) Check  collection and/or institution page if needed.
 3) Check data are well uploaded and link between collection, institution and data resource.
 
+#### Step 12
+Go to the dataset document file on the GBIF France drive and add the information about this new dataresource. 
