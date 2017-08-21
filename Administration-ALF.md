@@ -1,5 +1,5 @@
 ## Institution
-In this part, we will describe the different functionalities link to Institution :
+In this part, we will describe different functionalities link to Institution :
 * Show all institutions stored in ALF
 * View an institution
 * Create an institution
@@ -12,6 +12,31 @@ See the chapter [[Metadata|Metadata-ALF]] to modify institution's metadata.
 ### How to view institution's metadata
 
 ### How to create a new institution
+
+## Collection
+In this part, we will describe different functionalities link to Collection :
+* Show all collection stored in ALF
+* View a collection
+* Create a collection
+* Link a collection to an institution
+
+>**Note**  
+See the chapter [[Metadata|Metadata-ALF]] to modify collection's metadata.
+
+### How to show all the collection registred in ALF
+
+### How to view collection's metadata
+
+### How to create a new collection
+
+#### Step 1
+Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list) using login and password provided by GBIF France.
+
+#### Step 2
+Click on `Ajouter une collection`.
+
+#### Step 3  
+No metadata has been filled. You need to read the chapter [[Metadata|Metadata-ALF]] for entering metadata.
 
 ## Data Resource
 In this part, we will describe the different functionalities link to dataResource :
