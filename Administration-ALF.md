@@ -43,17 +43,17 @@ When you receive the email, download the DwC-A and open the occurrence.txt file.
 
 >**Note** (open the occurrence.txt):  
 1. Open Excel and an blank workbook  
-2. Choose `Data` Tab than click on `From text`  
+2. Choose `Data Tab` than click on `From text`  
 3. Choose your occurrence.txt  
-4. Choose `Delimited` on your `Text import Wizard` then click `Next`  
-5. Choose `Tab` as Delimeters, and `General` as Format
+4. Choose `Delimited` on your `Text import Wizard` and `File origin` as UTF-8 then click `Next`  
+5. Choose `Tab` as Delimeters, and `Text` as Format for each columns.
 
-Look for the Institution code and Collection code. We recommande you to use the `Filter` commande in order to find all the Collection code and Institution code (possibly more than one).  
+Look for Institution code and Collection code. We recommande you to use the `Filter` commande in order to find all the Collection code and Institution code (possibly more than one).  
 
 >**Important**: you need to keep the institution and collection code in order to create the mapping between Institution, Collection and DataResource.  
 
 #### Step 3
-Go to the [Administration page](http://portail.gbif.fr/collectory/manage/list) of ALF using login and password provided by GBIF France.
+Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list using login and password provided by GBIF France.
 
 #### Step 4
 Go to [Télécharger le fichier GBIF](http://metadonnee.gbif.fr/dataResource/gbifUpload) in order to download the DwC-A. 
