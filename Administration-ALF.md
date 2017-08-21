@@ -128,7 +128,8 @@ Go to `Administration > Gérer les provider map > Ajouter un Provider Map` than 
 More information on `How to create a provider code` and `How to create a provider map` sections.
 
 #### Step 10
-In Biocache, run `ingest -dr <dr-id>`  
+Connect to server hosting the biocache tool. 
+Run `sudo biocache ingest -dr <dr-id>` directly on the command line
 
 >**Note** For more information about the indexation of a new dataResource, see [[Biocache|Biocache-ALF]] chapter.
 
