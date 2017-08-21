@@ -53,7 +53,7 @@ Look for Institution code and Collection code. We recommande you to use the `Fil
 >**Important**: you need to keep the institution and collection code in order to create the mapping between Institution, Collection and DataResource.  
 
 #### Step 3
-Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list using login and password provided by GBIF France.
+Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list) using login and password provided by GBIF France.
 
 #### Step 4
 Go to [Télécharger le fichier GBIF](http://metadonnee.gbif.fr/dataResource/gbifUpload) in order to download the DwC-A. 
