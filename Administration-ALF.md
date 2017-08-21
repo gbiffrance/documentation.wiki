@@ -133,3 +133,9 @@ Run `sudo biocache ingest -dr <dr-id>` directly on the command line
 
 >**Note** For more information about the indexation of a new dataResource, see [[Biocache|Biocache-ALF]] chapter.
 
+#### Step 11
+Verification step: 
+1) Check dataresource page.
+2) Check  collection and/or institution page if needed.
+3) Check data are well uploaded and link between collection, institution and data resource.
+
