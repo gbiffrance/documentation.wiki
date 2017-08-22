@@ -141,3 +141,59 @@ Verification step:
 
 #### Step 12
 Go to the dataset document file on the GBIF France drive and add the information about this new dataresource. 
+
+## Contact
+In this part, we will describe the different functionalities link to contacts :
+* Show all contacts stored in ALF
+* View a contact
+* Create a contact
+* Link an existing contact to an institution / collection / data resource
+* Upload all contact from a country via GBIF.org API [code]
+
+### How to view contacts 
+
+#### Step 1
+Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list) using login and password provided by GBIF France.
+
+>**Notes**   
+In the `METADONNEES` section, you will be able to manage contacts.   
+In the `RAPPORTS` section, you will be able to view some reports linked to contacts (list, duplicate contacts, contacts linked to collections, etc.)
+
+#### Step 2
+1) Click on `Afficher tous les contacts`. 
+2) Click on `Afficher les rapports` than `Lister tous les contacts` in the last section of the page. 
+
+#### Step 3
+1) You can select any contact to see by clicking on its specific `ID` (contact management).
+2) You will access to the contact page by clicking on its name (report).  
+
+### How to create a contact
+To create a contact, you will be able to do directly on the contact management part or using the contact section in the institution/collection/data resource pages. Both way will bring you in the same creation form.
+
+#### Step 1 (using contact management section)
+Click on `Gérer les contacts` link than `Ajouter un Contact`.
+
+#### Step 1 (through institution/collection/data resource pages)
+On the contact section, click on the `Editer` button.   
+In the following page, you will have two choices : add an existing contact and create a new contact. You will click on `Ajouter un contact` to add a new contact to your system.  
+
+#### Step 2
+You need to fill information about this new contact as: 
+- Titre (Dr, Prof, Ms, Mr, etc.)
+- Prénom et nom
+- Téléphone et/ou portable
+- Email
+- Fax
+- Commentaire  
+
+You will also be able to make this new contact public by checking `Rendre public`.
+
+### How to link an existing contact to an institution, collection or data resource
+
+#### Step 1 
+On the contact section, click on the `Editer` button.   
+In the following page, you will have two choices : add an existing contact and create a new contact. 
+
+#### Step 2
+Choose the contact you want to add to this ressource than click on `Ajouter un contact existant`.
+The new contact will be display on the `Liste des contacts de cette collection` section.
