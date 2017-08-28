@@ -7,11 +7,33 @@ In this part, we will describe different functionalities link to Institution :
 >**Note**  
 See the chapter [[Metadata|Metadata-ALF]] to modify institution's metadata.
 
-### How to show all the institutions registred in ALF
+### How to show all institutions
+#### Step 1
+Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list) using login and password provided by GBIF France.
+
+>**Notes**   
+In the `FOURNISSEURS DE DONNEE` section, you will be able to manage institution.   
+In the `RAPPORTS` section, you will be able to view the list of all institution with a possibility to show or edit institution.
+
+#### Step 2
+1) Click on `Voir toutes les insitutions`. 
+2) Click on `Afficher les rapports` than `Lister toutes les institutions` in the last section of the page. 
+
+#### Step 3
+1) You can select any institution to see by clicking on its `name` (contact management).
+2) You will access to the institution page by clicking on `Afficher` or you can edit it by clicking on `Editer` (report).  
 
 ### How to view institution's metadata
 
 ### How to create a new institution
+#### Step 1
+Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list) using login and password provided by GBIF France.
+
+#### Step 2
+Click on `Voir toutes les institutions` then `Ajouter une nouvel institution`.
+
+#### Step 3  
+No metadata has been filled. You need to read the chapter [[Metadata|Metadata-ALF]] for entering metadata.
 
 ## Collection
 In this part, we will describe different functionalities link to Collection :
@@ -23,7 +45,21 @@ In this part, we will describe different functionalities link to Collection :
 >**Note**  
 See the chapter [[Metadata|Metadata-ALF]] to modify collection's metadata.
 
-### How to show all the collection registred in ALF
+### How to show all collections
+#### Step 1
+Go to the [ALF Administration page](http://portail.gbif.fr/collectory/manage/list) using login and password provided by GBIF France.
+
+>**Notes**   
+In the `COLLECTION` section, you will be able to manage collections.   
+In the `RAPPORTS` section, you will be able to view some reports linked to collections (list, list of data publisher code , list of taxonomic indication, etc.)
+
+#### Step 2
+1) Click on `Voir toutes les collections`. 
+2) Click on `Afficher les rapports` than `Liste de toutes les collections` in the `COLLECTIONS` section. 
+
+#### Step 3
+1) You can select any collection to see by clicking on its `name` (contact management).
+2) You will access to the collection page by clicking on `Afficher` or you can edit it by clicking on `Editer` (report). 
 
 ### How to view collection's metadata
 
