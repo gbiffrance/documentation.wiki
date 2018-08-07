@@ -39,15 +39,26 @@ We will find here some commands that we use a lot at the GBIF France.
 
 **La commande FIND**  
 
-    $ find / -name "filename" 
+Trouver un fichier dans l'arborescence 
+
+    $ find / -name <filename>
 
 Récupérer les lignes d'un fichier :
 
-    $ find . -type f -exec grep solr_hostname {} \;
+    $ find . -type f -exec grep <filename> {} \;
 
-**Knowing the java version installed and the folder where it is installed**  
+Récupère les lignes et le nom du fichier 
+
+    $ find <dossier>/ -type f -exec grep <filename> {} \; -print
+
+**JAVA**  
+Knowing the java version installed and the folder where it is installed
 
     $ sudo update-java-alternatives -l
+
+Changer le Java home   
+
+    $ export JAVA_HOME=/PATH/FOR/JAVA
 
 **Unzip an archive (depending of the archive format)**  
 
@@ -56,19 +67,17 @@ Récupérer les lignes d'un fichier :
     $ tar xvf [archive_name].tar   
     $ tar zxvf [archive_name].tar.gz  
 
-**Change Java home**    
+**Divers**
 
-    $ export JAVA_HOME=/PATH/FOR/JAVA
-
-**How to find the size of a folder**  
+***How to find the size of a folder***  
   
     $ du -hs  
 
-**List files with size human readable**  
+***List files with size human readable***  
 
     $ ls -lh   
 
-**Count number of files in a specific folder**  
+***Count number of files in a specific folder***  
 
     $ ls -Al | wc -l  
 
