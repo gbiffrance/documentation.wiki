@@ -37,7 +37,7 @@ This program allows you to use more than one windows in Unix. Moreover, if you l
 
 We will find here some commands that we use a lot at the GBIF France.
 
-**La commande FIND **  
+**La commande FIND**  
 
     $ find / -name "filename" 
 
