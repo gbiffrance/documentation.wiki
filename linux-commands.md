@@ -37,9 +37,13 @@ This program allows you to use more than one windows in Unix. Moreover, if you l
 
 We will find here some commands that we use a lot at the GBIF France.
 
-**Find a file**  
+**La commande FIND **  
 
     $ find / -name "filename" 
+
+Récupérer les lignes d'un fichier :
+
+    $ find . -type f -exec grep solr_hostname {} \;
 
 **Knowing the java version installed and the folder where it is installed**  
 
