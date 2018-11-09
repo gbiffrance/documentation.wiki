@@ -4,7 +4,7 @@ For the necessary drive memory space, it depends on the size and number of IPT y
 
 Take as an average estimate 5 M for each IPT + 10 GB for the data folder (eg : at GBIF France, with more than 60 datasets, our data file reach 23 Go).
 
-####Further information
+#### Further information
 
 You can install more than one instances of IPT on a single Tomcat.  
 Folder paths given in this guide are purely indicatives. You can choose any folder in your system.  
