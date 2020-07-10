@@ -2,7 +2,7 @@ You will find in this wiki all information needed to manage and improve GBIF Fra
 
 GBIF France team works on different projects links to its objectives and you will find documentation for all of those points :
 * [[Official website|Official-website]]
-* [[E-learning website|Introduction-ATutor]] : 
+* [[E-learning website|Introduction-Chamilo]] : 
 * [[French national portal of GBIF named ALF|Introduction-ALF]] 
 * [[Events website|Events-website]] (website skeleton for events hosted/proposed by GBIF France)
 * [[GBIF France harvester|GBIF-France-harvester]]
