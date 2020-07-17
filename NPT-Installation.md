@@ -1,3 +1,6 @@
+#### Warning: This tool is no longer supported by GBIF.
+
+
 #### Step 1
 
 Save the content of your database either with the interface or with command lines (see section `How to save Database` in the [[Database Management System (DBMS)|DBMS]] chapter). 

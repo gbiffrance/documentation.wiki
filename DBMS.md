@@ -28,7 +28,7 @@
 
 Save the content of your database either with the interface or with command lines.
 
-####Using mysqldump
+#### Using mysqldump
  
 First, you need to install mysqldump (if it's not already installed on your system)  
 ` $sudo apt-get install mysqldump`
