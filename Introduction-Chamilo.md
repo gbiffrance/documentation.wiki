@@ -4,7 +4,13 @@ Why did we choose Chamilo ?
 - Chamilo provide features who answers the needs of the GBIF France Team : easy page management, evaluation section, ...
 - Chamilo is used and apprroved by the GBIF Spain team
 
-Guides :
+We use Chamilo version 1.11
+
+Differences with a classical Chamilo:
+- visual interface with the GBIF France color style
+- options made on the admin section (site configuration)
+
+Guides:
 - [[User guide for participants|formation.gbif.fr (users)]]
 - [[Developper guide|formation.gbif.fr (developers)]]
 
