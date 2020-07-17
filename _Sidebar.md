@@ -8,10 +8,11 @@
   * [[Apache2|Apache2]]
   * [[Linux helpful command|linux-commands]]
 * [[GBIF France website|Official-website]]
+* [[Generic website|generic-website]]
 * E-learning website
-  * [[Introduction|Introduction-Chamilo]]
-  * [[formation.gbif.fr (users)|formation.gbif.fr (users)]]
-  * [[formation.gbif.fr (developers)|formation.gbif.fr (developers)]]
+  * [[Introduction|formation.gbif.fr-Introduction]]
+  * [[formation.gbif.fr (users)|formation.gbif.fr-users]]
+  * [[formation.gbif.fr (developers)|formation.gbif.fr-developers]]
 * National portal of GBIF
   * [[Introduction|Introduction-ALF]]
   * [[Glossary|Glossary-ALF]]
